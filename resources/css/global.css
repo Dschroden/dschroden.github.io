@@ -19,11 +19,13 @@ nav {
 }
 
 .nav-title {
+    /*Allows the title to scale with the viewport width. Keeping it readable and the appropriate number of lines */
     font-size: clamp(1rem, 11cqi, 3rem);
     font-weight: 500;
 }
 
 .nav-subtitle {
+    /*Allows the title to scale with the viewport width. Keeping it readable and the appropriate number of lines */
     font-size: clamp(0.5rem, 6cqi, 1.5rem);
     color: rgb(182, 182, 182);
     font-weight: 400;

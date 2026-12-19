@@ -1,0 +1,23 @@
+.main {
+    /* Left to right */
+  background: linear-gradient(to right, rgb(204, 204, 16), rgb(3, 3, 3));
+  position: absolute;
+  left: 20%;
+  width: 80%;
+  height: 100vh;
+}
+
+.landing-page{
+    background-color: rgb(236, 235, 235);
+    position: absolute;
+    top: 12%;
+    height: 18%;
+    width: 100%;
+}
+
+.landing-page_title{
+    color: black;
+    position: absolute;
+    left: 50%;
+    top: 17%;
+}
